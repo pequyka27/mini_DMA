@@ -1,0 +1,40 @@
+# Mini DMA SystemVerilog Random Verification
+
+Phase: 2 - SystemVerilog OOP and Random Verification
+
+Public repo target: `mini-dma-sv-verif`
+
+## Goal
+
+Build a small direct-interface DMA and verify it with a SystemVerilog class-based self-checking environment. This is the bridge between simple RTL projects and the later APB/UVM DMA capstone.
+
+## DUT Scope
+
+- Direct config signals: `start`, `src_addr`, `dst_addr`, `len`.
+- Status signals: `busy`, `done`, `error`.
+- Word-based copy between simple memory models.
+- No APB, no UVM, no RAL in this phase.
+
+## Verification Components
+
+- `DmaTransaction`
+- Generator
+- Driver
+- Monitor
+- Scoreboard
+- Directed sequence
+- Random sequence
+
+## Tests
+
+- Length 0, 1, and maximum legal length.
+- Aligned source and destination addresses.
+- Back-to-back transfers.
+- Reset during transfer.
+- 100 then 1000 constrained-random transfers.
+
+## Done Criteria
+
+- Scoreboard predicts final destination memory independently.
+- Pass/fail does not require waveform inspection.
+- Random seed is printed in logs.
