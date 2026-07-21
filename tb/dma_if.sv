@@ -20,6 +20,11 @@ interface dma_if (input clk, rstn);
         input start, src_addr, dst_addr, len, rd_data
     );
 
+    modport RAM_DRIVER (
+        input clk, rstn, busy, done, error, wt_en, rd_en, rd_addr, wt_addr, wt_data, start, src_addr, dst_addr, len, 
+        output rd_data
+    );
+
     clocking cb @(posedge clk);
         default input #1ns output #1ns;
 

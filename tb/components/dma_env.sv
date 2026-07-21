@@ -1,32 +1,41 @@
 class dma_env;
     virtual dma_if.DRIVER dma_if_drv_h;
+    virtual dma_if.MEM_DRIVER dma_if_mem_drv_h;
     virtual dma_if.MONITOR dma_if_mon_h;
 
     mailbox #(dma_tx) gen_drv;
     mailbox #(dma_tx) mon_sb;
 
+    dma_ram dma_ram_h;
+
     dma_gen dma_gen_h;
     dma_drv dma_drv_h;
+    dma_mem_drv dma_mem_drv_h;
     dma_mon dma_mon_h;
     dma_sb dma_sb_h;
 
-    function new(virtual dma_if.DRIVER dma_if_drv_h, virtual dma_if.MONITOR dma_if_mon_h);
+    function new(virtual dma_if.DRIVER dma_if_drv_h, virtual dma_if.DRIVER dma_if_mem_drv_h, virtual dma_if.MONITOR dma_if_mon_h, dma_ram dma_ram_h);
         this.dma_if_drv_h= dma_if_drv_h;
+        this.dma_if_mem_drv_h= dma_if_mem_drv_h;
         this.dma_if_mon_h= dma_if_mon_h;
 
         gen_drv= new();
         mon_sb= new();
 
+        this.dma_ram_h= dma_ram_h;
+
         dma_gen_h= new(gen_drv);
         dma_drv_h= new(gen_drv, dma_if_drv_h);
+        dma_mem_drv_h= new(dma_if_mem_drv_h, dma_ram_h);
         dma_mon_h= new(mon_sb, dma_if_mon_h);
-        dma_sb_h= new(mon_sb);
+        dma_sb_h= new(mon_sb, dma_ram_h);
     endfunction //new()
 
     task automatic run();
         fork
             dma_gen_h.run();
             dma_drv_h.run();
+            dma_mem_drv_h.run();
             dma_mon_h.run();
             dma_sb_h.run();
         join_any
@@ -34,6 +43,6 @@ class dma_env;
         wait(gen_drv.num()==0);
         wait(mon_sb.num()==0);
 
-        #100 $display("===TEST FINISHES===");
+        #100 $display("===TEST FINISH===");
     endtask //automatic
 endclass //dma_env
