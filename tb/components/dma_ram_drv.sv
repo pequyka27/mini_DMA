@@ -1,5 +1,5 @@
 class dma_ram_drv;
-    virtual dma_if dma.RAM_DRIVER dma_if_h;
+    virtual dma_if.RAM_DRIVER dma_if_h;
     dma_ram dma_ram_h;
 
     function new(virtual dma_if.RAM_DRIVER dma_if_h, dma_ram dma_ram_h);
