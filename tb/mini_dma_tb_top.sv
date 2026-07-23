@@ -9,6 +9,7 @@ module mini_dma_tb_top ();
 
     dma_ram dma_ram_h;
     dma_env dma_env_h;
+    dma_seq_random_basic dma_seq_h;
 
     mini_dma dut (.clk(dma_if_h.clk),
                   .rstn(dma_if_h.rstn),
@@ -62,7 +63,9 @@ module mini_dma_tb_top ();
                        .seed(seed),
                        .num(num));
 
-        dma_env_h.run();
+        dma_seq_h= new(dma_env_h.gen_drv, num);
+
+        dma_env_h.run(dma_seq_h);
 
         repeat(5) @(posedge clk);
 
@@ -70,6 +73,4 @@ module mini_dma_tb_top ();
         $finish;
     end
 
-//virtual dma_if.DRIVER dma_if_drv_h, virtual dma_if.DRIVER dma_if_mem_drv_h, virtual dma_if.MONITOR dma_if_mon_h, dma_ram dma_ram_h, int num
-    
 endmodule

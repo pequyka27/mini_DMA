@@ -44,8 +44,8 @@ module mini_dma (
                 wt_addr<= dst_addr;
                 len_left<= len-1;
             end else if (state==WAIT_WT) begin
-                rd_addr<= rd_addr+1;
-                wt_addr<= wt_addr+1;
+                rd_addr<= rd_addr+4;
+                wt_addr<= wt_addr+4;
                 len_left<= len_left-1;
             end
         end

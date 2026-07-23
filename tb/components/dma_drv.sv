@@ -9,6 +9,7 @@ class dma_drv;
     endfunction //new()
 
     task automatic run();
+        dma_if_h.start <= 0;
         forever begin
             gen_drv.get(item); 
             @(posedge dma_if_h.clk);

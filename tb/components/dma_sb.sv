@@ -30,8 +30,8 @@ class dma_sb;
                 expected_wt.delete();
 
                 for (int i=0; i<item.len; i++) begin
-                    expected_rd.push_back(item.src_addr+i);
-                    expected_wt.push_back('{item.dst_addr+i,dma_ram_h.read(item.src_addr+i)});
+                    expected_rd.push_back(item.src_addr+i*4);
+                    expected_wt.push_back('{item.dst_addr+i*4,dma_ram_h.read(item.src_addr+i*4)});
                 end
             end 
             if (item.rd_en) begin

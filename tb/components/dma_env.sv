@@ -8,7 +8,7 @@ class dma_env;
 
     dma_ram dma_ram_h;
 
-    dma_gen dma_gen_h;
+    dma_seq dma_seq_h;
     dma_drv dma_drv_h;
     dma_ram_drv dma_ram_drv_h;
     dma_mon dma_mon_h;
@@ -27,8 +27,6 @@ class dma_env;
 
         this.dma_ram_h= dma_ram_h;
 
-        dma_gen_h= new(gen_drv);
-        dma_gen_h.srandom(seed);
         dma_drv_h= new(gen_drv, dma_if_drv_h);
         dma_ram_drv_h= new(dma_if_mem_drv_h, dma_ram_h);
         dma_mon_h= new(mon_sb, dma_if_mon_h);
@@ -38,9 +36,13 @@ class dma_env;
         this.seed= seed;
     endfunction //new()
 
-    task automatic run();
+    task automatic run(dma_seq seq_h= null);
+        if (seq_h== null) begin
+            dma_seq_random_basic default_seq= new(gen_drv, num);
+            seq_h= default_seq;
+        end
         fork
-            dma_gen_h.run_random_basic(num);
+            seq_h.run();
             dma_drv_h.run();
             dma_ram_drv_h.run();
             dma_mon_h.run();

@@ -3,7 +3,7 @@ package dma_pkg;
     `include "ram/dma_ram.sv"
 
 
-    `include "components/dma_gen.sv"
+    `include "components/dma_seq.sv"
     `include "components/dma_drv.sv"
     `include "ram/dma_ram_drv.sv"
     `include "components/dma_mon.sv"
