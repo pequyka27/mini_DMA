@@ -1,1 +1,0 @@
-"mini_dma_tb_top" -debug "typical" -s "top_sim" 
