@@ -10,13 +10,13 @@ class dma_env;
 
     dma_gen dma_gen_h;
     dma_drv dma_drv_h;
-    dma_mem_drv dma_ram_drv_h;
+    dma_ram_drv dma_ram_drv_h;
     dma_mon dma_mon_h;
     dma_sb dma_sb_h;
 
     int num;
 
-    function new(virtual dma_if.DRIVER dma_if_drv_h, virtual dma_if.DRIVER dma_if_mem_drv_h, virtual dma_if.MONITOR dma_if_mon_h, dma_ram dma_ram_h, int num);
+    function new(virtual dma_if.DRIVER dma_if_drv_h, virtual dma_if.RAM_DRIVER dma_if_mem_drv_h, virtual dma_if.MONITOR dma_if_mon_h, dma_ram dma_ram_h, int num);
         this.dma_if_drv_h= dma_if_drv_h;
         this.dma_if_mem_drv_h= dma_if_mem_drv_h;
         this.dma_if_mon_h= dma_if_mon_h;

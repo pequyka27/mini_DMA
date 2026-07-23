@@ -38,3 +38,8 @@ Build a small direct-interface DMA and verify it with a SystemVerilog class-base
 - Scoreboard predicts final destination memory independently.
 - Pass/fail does not require waveform inspection.
 - Random seed is printed in logs.
+
+## How to run
+- xvlog -sv -f filelist.f
+- xelab mini_dma_tb_top -debug typical -s tb_top
+- xsim tb_top -runall

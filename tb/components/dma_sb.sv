@@ -22,7 +22,7 @@ class dma_sb;
         forever begin
             mon_sb.get(item);
 
-            if (item.start && ~item.busy) begin
+            if (item.start) begin
                 expected_rd.delete();
                 expected_wt.delete();
 

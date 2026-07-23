@@ -11,7 +11,7 @@ interface dma_if (input clk, rstn);
 
     modport DRIVER (
         input clk, rstn, busy, done, error, wt_en, rd_en, rd_addr, wt_addr, wt_data,
-        output start, src_addr, dst_addr, len, rd_data
+        output start, src_addr, dst_addr, len
     );
 
     modport MONITOR (

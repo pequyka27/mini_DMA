@@ -3,6 +3,7 @@ class dma_tx;
     rand shortint len;
     rand logic[31:0] src_addr, dst_addr;
     rand logic[31:0] rd_data;
+    logic start;
 
     logic busy, done, error;
     logic[31:0] rd_addr, wt_addr;
@@ -13,7 +14,10 @@ class dma_tx;
         rstn dist {1:/990, 0:/10};
     }
     constraint addr_limit {
-        src_addr inside {[32'h0:32'hFF9]};
-        dst_addr inside {[32'h0:32'hFF9]};
+        src_addr inside {[32'h000:32'h3FF]};
+        dst_addr inside {[32'h400:32'h7FF]};
+    }
+    constraint valid_len {
+        len inside {[1:32]};
     }
 endclass //dma_tx

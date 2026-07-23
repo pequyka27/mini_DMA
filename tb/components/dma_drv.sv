@@ -16,7 +16,6 @@ class dma_drv;
             dma_if_h.src_addr<= item.src_addr;
             dma_if_h.dst_addr<= item.dst_addr;
             dma_if_h.len<= item.len;
-            dma_if_h.rd_data<= item.rd_data;
             dma_if_h.start<= 1;
 
             @(posedge dma_if_h.clk);

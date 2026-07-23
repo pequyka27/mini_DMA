@@ -13,9 +13,10 @@ class dma_mon;
         forever begin
             @(posedge dma_if_h.clk);
 
-            if (dma_if_h.rd_en || dma_if_h.wt_en) begin
+            if (dma_if_h.start || dma_if_h.rd_en || dma_if_h.wt_en) begin
                 dma_tx_h= new();
 
+                dma_tx_h.start= dma_if_h.start;
                 dma_tx_h.src_addr= dma_if_h.src_addr;
                 dma_tx_h.dst_addr= dma_if_h.dst_addr;
                 dma_tx_h.len= dma_if_h.len;
