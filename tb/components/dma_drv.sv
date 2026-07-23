@@ -22,7 +22,7 @@ class dma_drv;
             @(posedge dma_if_h.clk);
             dma_if_h.start<= 0;
 
-            wait(dma_if_h.done==1);
+            wait(dma_if_h.done== 1 || dma_if_h.error== 1);
         end
     endtask //automatic
 

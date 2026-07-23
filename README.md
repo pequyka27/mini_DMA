@@ -42,6 +42,30 @@ Build a small direct-interface DMA and verify it with a SystemVerilog class-base
 ## How to run
 
 From the `sim/` directory:
-- `xvlog -sv -f filelist.f`
-- `xelab mini_dma_tb_top -debug typical -s tb_top`
-- `xsim tb_top -runall -testplusarg '"NUM=20"' -sv_seed 9999 -testplusarg '"SEED=9999"'`
+
+### 1. Compile & Elaborate
+```powershell
+xvlog -sv -f filelist.f
+xelab mini_dma_tb_top -debug typical -s tb_top
+```
+
+### 2. Run Simulation
+
+- **Run All Testcases (Default Master Sequence):**
+  ```powershell
+  xsim tb_top -runall -testplusarg '"NUM=20"' -testplusarg '"SEED=9999"'
+  ```
+
+- **Run Specific Testcase (`TESTNAME`):**
+  - **Basic Random Test:**
+    ```powershell
+    xsim tb_top -runall -testplusarg '"NUM=20"' -testplusarg '"TESTNAME=basic"'
+    ```
+  - **Directed Length Test:**
+    ```powershell
+    xsim tb_top -runall -testplusarg '"NUM=20"' -testplusarg '"TESTNAME=direct_len"'
+    ```
+  - **Random Reset Test:**
+    ```powershell
+    xsim tb_top -runall -testplusarg '"NUM=20"' -testplusarg '"TESTNAME=rstn"'
+    ```

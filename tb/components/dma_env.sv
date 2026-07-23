@@ -37,10 +37,26 @@ class dma_env;
     endfunction //new()
 
     task automatic run(dma_seq seq_h= null);
+        string test_name;
+        dma_seq_random_basic seq_basic;
+        dma_seq_random_rstn  seq_rstn;
+        dma_seq_direct_len   seq_len;
+        dma_seq_master       seq_mst;
+
         if (seq_h== null) begin
-            dma_seq_random_basic default_seq= new(gen_drv, num);
-            seq_h= default_seq;
+            if ($value$plusargs("TESTNAME=%s", test_name)) begin
+                case (test_name)
+                    "basic":      begin seq_basic= new(gen_drv, num); seq_h= seq_basic; end
+                    "rstn":       begin seq_rstn= new(gen_drv, num); seq_h= seq_rstn;  end
+                    "direct_len": begin seq_len= new(gen_drv, num); seq_h= seq_len;   end
+                    default:      begin seq_mst= new(gen_drv, num); seq_h= seq_mst;   end
+                endcase
+            end else begin
+                seq_mst= new(gen_drv, num);
+                seq_h= seq_mst;
+            end
         end
+
         fork
             seq_h.run();
             dma_drv_h.run();
@@ -49,7 +65,7 @@ class dma_env;
             dma_sb_h.run();
         join_any
 
-        wait(gen_drv.num()==0);
+        wait(gen_drv.num()== 0);
         wait(mon_sb.num()==0);
 
         #100 $display("===TEST FINISH===");

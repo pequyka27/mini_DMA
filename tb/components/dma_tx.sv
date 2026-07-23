@@ -22,6 +22,6 @@ class dma_tx;
         dst_addr[1:0]== 2'b00; 
     }
     constraint valid_len {
-        len inside {[1:32]};
+        len inside {[0:127]};
     }
 endclass //dma_tx

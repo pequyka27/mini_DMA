@@ -71,19 +71,33 @@ class dma_seq_direct_len extends dma_seq;
     endtask //automatic
 endclass //dma_seq_direct_len
 
-class dma_seq_random_back2back extends dma_seq;
+class dma_seq_master extends dma_seq;
+    dma_seq_random_basic seq1;
+    dma_seq_random_rstn seq2;
+    dma_seq_direct_len seq3;
+
     function new(mailbox #(dma_tx) seq_drv, int n);
         super.new(seq_drv, n);
-    endfunction
 
-    task automatic run();
-        repeat (n) begin
-            dma_tx_h= new();
-            
-            assert(dma_tx_h.randomize())
-            else $fatal(1,"Randomized fail.");
+        seq1= new(seq_drv, n);
+        seq2= new(seq_drv, n);
+        seq3= new(seq_drv, n);                
+    endfunction //new()
 
-            seq_drv.put(dma_tx_h);
-        end
-    endtask //automatic
-endclass //dma_seq_random_rstn
+    task run();
+        $display("\n======================================");
+        $display("[TEST 1] Running random Basic...");
+        $display("======================================");
+        seq1.run();
+
+        $display("\n======================================");
+        $display("[TEST 2] Running random Reset...");
+        $display("======================================");
+        seq2.run();
+
+        $display("\n======================================");
+        $display("[TEST 3] Running direct Length...");
+        $display("======================================");
+        seq3.run();
+    endtask 
+endclass //dma_seq
