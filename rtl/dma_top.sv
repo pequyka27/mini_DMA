@@ -1,4 +1,4 @@
-module mini_dma (
+module dma_top (
     input logic clk, rstn,
     input logic start, 
     input logic[31:0] src_addr, dst_addr, 

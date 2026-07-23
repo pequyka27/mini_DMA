@@ -2,7 +2,7 @@
 
 import dma_pkg::*;
 
-module mini_dma_tb_top ();
+module dma_tb_top ();
     logic clk, rstn;
 
     dma_if dma_if_h(clk, rstn);
@@ -10,7 +10,7 @@ module mini_dma_tb_top ();
     dma_ram dma_ram_h;
     dma_env dma_env_h;
 
-    mini_dma dut (.clk(dma_if_h.clk),
+    dma_top dut (.clk(dma_if_h.clk),
                   .rstn(dma_if_h.rstn),
                   .start(dma_if_h.start),
                   .src_addr(dma_if_h.src_addr),
