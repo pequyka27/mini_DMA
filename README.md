@@ -40,6 +40,8 @@ Build a small direct-interface DMA and verify it with a SystemVerilog class-base
 - Random seed is printed in logs.
 
 ## How to run
-- xvlog -sv -f filelist.f
-- xelab mini_dma_tb_top -debug typical -s tb_top
-- xsim tb_top -runall
+
+From the `sim/` directory:
+- `xvlog -sv -f filelist.f`
+- `xelab mini_dma_tb_top -debug typical -s tb_top`
+- `xsim tb_top -runall -testplusarg '"NUM=20"' -sv_seed 9999 -testplusarg '"SEED=9999"'`

@@ -12,10 +12,13 @@ class dma_sb;
 
     bit[31:0] expected_rd[$];
     addr_data_t expected_wt[$];
+    int pass, fail;
 
     function new(mailbox #(dma_tx) mon_sb, dma_ram dma_ram_h);
         this.mon_sb= mon_sb;  
         this.dma_ram_h= dma_ram_h;
+        pass= 0;
+        fail= 0;
     endfunction //new()
 
     task automatic run();
@@ -32,26 +35,50 @@ class dma_sb;
                 end
             end 
             if (item.rd_en) begin
-                if (expected_rd.size()==0)
+                if (expected_rd.size()==0) begin
                     $error("Unexpected rd_en signal from DUT.");
-                else begin
+                    fail++;
+                end else begin
                     bit[31:0] expected_rd_addr= expected_rd.pop_front();
-                    if (expected_rd_addr!==item.rd_addr)
+                    if (expected_rd_addr!==item.rd_addr) begin
                         $error("Read address mismatch. Expected: %h, Got: %h", expected_rd_addr, item.rd_addr);
+                        fail++;
+                    end else
+                        pass++;
                 end
             end
             if (item.wt_en) begin
-                if (expected_wt.size()==0)
+                if (expected_wt.size()==0) begin
                     $error("Unexpected wt_en signal from DUT.");
-                else begin
+                    fail++;
+                end else begin
                     addr_data_t write_item= expected_wt.pop_front();
 
-                    if (write_item.addr!==item.wt_addr)
+                    if (write_item.addr!==item.wt_addr) begin
                         $error("Write address mismatch. Expected: %h, Got: %h", write_item.addr, item.wt_addr);
-                    if (write_item.data!==item.wt_data)
+                        fail++;
+                    end else
+                        pass++;
+                    if (write_item.data!==item.wt_data) begin
                         $error("Write data mismatch. Expected: %h, Got: %h", write_item.data, item.wt_data);
+                        fail++;
+                    end else
+                        pass++;
                 end
             end
         end
     endtask //automatic
+
+    function void report;
+        $display("\n=============================================");
+        $display("              SCOREBOARD REPORT");
+        $display("---------------------------------------------");
+        $display("    Total checks passed: %0d.", pass);
+        $display("    Total checks failed: %0d.", fail);
+        if (fail==0) 
+            $display("                               TEST PASSED.");
+        else 
+            $display("                               TEST FAILED.");
+        $display("=============================================");
+    endfunction
 endclass //dma_sb

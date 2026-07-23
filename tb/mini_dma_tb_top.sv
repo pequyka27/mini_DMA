@@ -3,20 +3,12 @@
 import dma_pkg::*;
 
 module mini_dma_tb_top ();
-    localparam NUM = 10;
-
     logic clk, rstn;
 
     dma_if dma_if_h(clk, rstn);
 
     dma_ram dma_ram_h;
     dma_env dma_env_h;
-
-    initial begin
-        forever begin
-            #5 clk= ~clk;
-        end
-    end
 
     mini_dma dut (.clk(dma_if_h.clk),
                   .rstn(dma_if_h.rstn),
@@ -35,6 +27,26 @@ module mini_dma_tb_top ();
                   .wt_data(dma_if_h.wt_data));
 
     initial begin
+        forever begin
+            #5 clk= ~clk;
+        end
+    end
+
+    int num;
+    int seed;
+    int dummy;
+    initial begin
+        if (!$value$plusargs("NUM=%d", num))
+            num = 10;
+        if ($value$plusargs("SEED=%d", seed)) begin
+            dummy = $urandom(seed);
+        end else begin
+            seed = 1;
+        end
+        $display("=== START TEST (N=%0d, SEED=%0d) ===", num, seed);
+    end
+
+    initial begin
         clk= 0;
         rstn= 0;
 
@@ -47,11 +59,13 @@ module mini_dma_tb_top ();
                        .dma_if_mem_drv_h(dma_if_h.RAM_DRIVER),
                        .dma_if_mon_h(dma_if_h.MONITOR),
                        .dma_ram_h(dma_ram_h),
-                       .num(NUM));
+                       .seed(seed),
+                       .num(num));
 
         dma_env_h.run();
 
         repeat(5) @(posedge clk);
+
         $display("Simulation completed successfully!");
         $finish;
     end
