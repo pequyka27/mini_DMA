@@ -1,4 +1,4 @@
-module dma_fifo #(parameter LENGTH=32, DEPTH= 16) (
+module dma_fifo #(parameter LENGTH=32, DEPTH= 128) (
     input logic clk, rstn,
     input logic push, pop,
     input bit[31:0] din, 

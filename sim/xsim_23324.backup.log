@@ -1,0 +1,1301 @@
+#-----------------------------------------------------------
+# xsim v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Jul 24 18:49:23 2026
+# Process ID         : 23324
+# Current directory  : D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/sim
+# Command line       : xsim.exe -mode tcl -source {xsim.dir/tb_top/xsim_script.tcl}
+# Log file           : D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/sim/xsim.log
+# Journal file       : D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/sim\xsim.jou
+# Running On         : Pequyka
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450HX
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 21168 MB
+# Swap memory        : 7784 MB
+# Total Virtual      : 28953 MB
+# Available Virtual  : 7310 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_top/xsim_script.tcl
+# xsim {tb_top} -testplusarg NUM=20 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+=== START TEST (N=20, SEED=1) ===
+
+======================================
+Running Sequene 0/2
+======================================
+
+======================================
+Running Sequene 1/2
+======================================
+Error: Write data mismatch. Expected: 00000000, Got: b9ee5aaa
+Time: 85 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 82f5922a, Got: 54145ec5
+Time: 105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 612ed736, Got: a845eee0
+Time: 125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6ff1975d, Got: 5c53e8da
+Time: 145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6234498a, Got: 72e72987
+Time: 165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b06847a0, Got: 436320c0
+Time: 185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1b2d1867, Got: 2059defd
+Time: 205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9fb7099b, Got: 7d6161f1
+Time: 225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 93410885, Got: 501f513b
+Time: 245 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 40c482b2, Got: 2e6e20ec
+Time: 265 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 70793038, Got: 607b8c4d
+Time: 285 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: abcf82de, Got: 03ba38bd
+Time: 305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b09add88, Got: 6c940590
+Time: 325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b22859aa, Got: 21140dc0
+Time: 345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4d0f91dd, Got: 5df7dc88
+Time: 365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a4ce467e, Got: 7daa6f65
+Time: 385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4a8be218, Got: 56f6a028
+Time: 405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1ebe7d25, Got: 979b73f5
+Time: 425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b4ee7cb0, Got: 438cc3a3
+Time: 445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9545e35a, Got: 7f7a5ec8
+Time: 465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1a8363cb, Got: 3404607f
+Time: 485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9715d2bd, Got: 4f71e07b
+Time: 505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 77912423, Got: ac5bb617
+Time: 585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4eec3f43, Got: 121487ee
+Time: 605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 60601696, Got: 66021200
+Time: 625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6186686a, Got: 57f13ab9
+Time: 645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 125dc817, Got: 3072a7ad
+Time: 665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6a05c2a8, Got: 72bddeae
+Time: 685 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9674b9ae, Got: 4b8c2b12
+Time: 705 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4aaf1967, Got: 28d281c5
+Time: 725 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7bfed2bf, Got: 34b4dc0f
+Time: 745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1b906073, Got: 12738c6d
+Time: 765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 00410721, Got: 663f79db
+Time: 785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: bb460e33, Got: 7c3fd9e1
+Time: 805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1af455ea, Got: 56d66ea6
+Time: 825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0eb3664e, Got: 9b355d0c
+Time: 845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3d15e881, Got: 49f97481
+Time: 865 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 977536ed, Got: 580a3e6c
+Time: 885 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a0cfe328, Got: 26289d3b
+Time: 905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 733f9b78, Got: 5de5cba9
+Time: 925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 702211bd, Got: 8ab4d265
+Time: 945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 35f00a15, Got: 90f1f4e5
+Time: 965 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 30dd6fa0, Got: 292fa58d
+Time: 985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6ed7c08e, Got: 20ff815d
+Time: 1005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 33e477f2, Got: a4c7caa4
+Time: 1025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 31f17642, Got: 64c1e793
+Time: 1045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4df77031, Got: a0c936d1
+Time: 1065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 05c168f0, Got: 81dbe824
+Time: 1085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 45910175, Got: b7b2df33
+Time: 1105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 669dcfb7, Got: 138871a6
+Time: 1125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 587c1604, Got: 6c5f38a7
+Time: 1145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 156459ca, Got: 9e0d1779
+Time: 1165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 241217da, Got: 7c022981
+Time: 1185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3195891f, Got: 7c8e2dde
+Time: 1205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 68616229, Got: 46f9e2ea
+Time: 1225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1a9b4557, Got: 0c737a03
+Time: 1305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 42fc0c6b, Got: 4c30ce77
+Time: 1325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8901a7e2, Got: 2b5d6e94
+Time: 1345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7d6161f1, Got: 93410885
+Time: 1425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 501f513b, Got: 40c482b2
+Time: 1445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2e6e20ec, Got: 70793038
+Time: 1465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 607b8c4d, Got: abcf82de
+Time: 1485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 03ba38bd, Got: b09add88
+Time: 1505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6c940590, Got: b22859aa
+Time: 1525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 21140dc0, Got: 4d0f91dd
+Time: 1545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5df7dc88, Got: a4ce467e
+Time: 1565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7daa6f65, Got: 4a8be218
+Time: 1585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 56f6a028, Got: 1ebe7d25
+Time: 1605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 979b73f5, Got: b4ee7cb0
+Time: 1625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 438cc3a3, Got: 9545e35a
+Time: 1645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7f7a5ec8, Got: 1a8363cb
+Time: 1665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3404607f, Got: 9715d2bd
+Time: 1685 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4f71e07b, Got: 77912423
+Time: 1705 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 932ab161, Got: 239ced39
+Time: 1725 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b7d0e898, Got: 5626bdcc
+Time: 1745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6fcdbbb0, Got: 40d2907a
+Time: 1765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 81842c61, Got: 02f86d11
+Time: 1785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 646f7db3, Got: b95514f9
+Time: 1805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 591f2ade, Got: 543d3964
+Time: 1825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7a27a573, Got: 5aa3573f
+Time: 1845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5735a675, Got: 5e972326
+Time: 1865 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 93f86c38, Got: 3054d153
+Time: 1885 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 32d45c8a, Got: 8e2011ab
+Time: 1905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0af82892, Got: 8a0a0300
+Time: 1925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6cb734d1, Got: 1ef094ca
+Time: 1945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3a5ed453, Got: 9f8b915c
+Time: 1965 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2d10a675, Got: 4556fce6
+Time: 1985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1a9b4557, Got: 0c737a03
+Time: 2005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 42fc0c6b, Got: 4c30ce77
+Time: 2025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8901a7e2, Got: 2b5d6e94
+Time: 2045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a995945c, Got: ac5bb617
+Time: 2065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4eec3f43, Got: 121487ee
+Time: 2085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 60601696, Got: 66021200
+Time: 2105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6186686a, Got: 57f13ab9
+Time: 2125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9f8b915c, Got: 2d10a675
+Time: 2205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4556fce6, Got: 1a9b4557
+Time: 2225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0c737a03, Got: 42fc0c6b
+Time: 2245 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4c30ce77, Got: 8901a7e2
+Time: 2265 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2b5d6e94, Got: a995945c
+Time: 2285 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: ac5bb617, Got: 99c7db47
+Time: 2365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 644791b0, Got: 63f468af
+Time: 2385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b9536ca3, Got: 91583826
+Time: 2405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b9ee5aaa, Got: 82f5922a
+Time: 2425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 54145ec5, Got: 612ed736
+Time: 2445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a845eee0, Got: 6ff1975d
+Time: 2465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5c53e8da, Got: 6234498a
+Time: 2485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 72e72987, Got: b06847a0
+Time: 2505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 436320c0, Got: 1b2d1867
+Time: 2525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2059defd, Got: 9fb7099b
+Time: 2545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7d6161f1, Got: 93410885
+Time: 2565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 501f513b, Got: 40c482b2
+Time: 2585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2e6e20ec, Got: 70793038
+Time: 2605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 607b8c4d, Got: abcf82de
+Time: 2625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 03ba38bd, Got: b09add88
+Time: 2645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6c940590, Got: b22859aa
+Time: 2665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 294b6595, Got: 62e900ff
+Time: 2745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: ab20136d, Got: 8d92f746
+Time: 2765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 46dd69ae, Got: 64738010
+Time: 2785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9eeb2f6c, Got: 7028cf44
+Time: 2805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 475c810f, Got: 4a0b42d9
+Time: 2825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7dbbc68a, Got: 0e39eabd
+Time: 2845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: ae7ec2e9, Got: 9ca6f5f6
+Time: 2865 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 99c7db47, Got: 644791b0
+Time: 2885 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 63f468af, Got: b9536ca3
+Time: 2905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 91583826, Got: b9ee5aaa
+Time: 2925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 82f5922a, Got: 54145ec5
+Time: 2945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 612ed736, Got: a845eee0
+Time: 2965 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6ff1975d, Got: 5c53e8da
+Time: 2985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6234498a, Got: 72e72987
+Time: 3005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b06847a0, Got: 436320c0
+Time: 3025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1b2d1867, Got: 2059defd
+Time: 3045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9fb7099b, Got: 7d6161f1
+Time: 3065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 93410885, Got: 501f513b
+Time: 3085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 40c482b2, Got: 2e6e20ec
+Time: 3105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 70793038, Got: 607b8c4d
+Time: 3125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: abcf82de, Got: 03ba38bd
+Time: 3145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b09add88, Got: 6c940590
+Time: 3165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b22859aa, Got: 21140dc0
+Time: 3185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4d0f91dd, Got: 5df7dc88
+Time: 3205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a4ce467e, Got: 7daa6f65
+Time: 3225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4a0b42d9, Got: 7dbbc68a
+Time: 3305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0e39eabd, Got: ae7ec2e9
+Time: 3325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9ca6f5f6, Got: 99c7db47
+Time: 3345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 644791b0, Got: 63f468af
+Time: 3365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b9536ca3, Got: 91583826
+Time: 3385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b9ee5aaa, Got: 82f5922a
+Time: 3405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 54145ec5, Got: 612ed736
+Time: 3425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a845eee0, Got: 6ff1975d
+Time: 3445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5c53e8da, Got: 6234498a
+Time: 3465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 72e72987, Got: b06847a0
+Time: 3485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 436320c0, Got: 1b2d1867
+Time: 3505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2059defd, Got: 9fb7099b
+Time: 3525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7d6161f1, Got: 93410885
+Time: 3545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 501f513b, Got: 40c482b2
+Time: 3565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2e6e20ec, Got: 70793038
+Time: 3585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 607b8c4d, Got: abcf82de
+Time: 3605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 03ba38bd, Got: b09add88
+Time: 3625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6c940590, Got: b22859aa
+Time: 3645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 21140dc0, Got: 4d0f91dd
+Time: 3665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5df7dc88, Got: a4ce467e
+Time: 3685 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7daa6f65, Got: 4a8be218
+Time: 3705 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 56f6a028, Got: 1ebe7d25
+Time: 3725 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 979b73f5, Got: b4ee7cb0
+Time: 3745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 438cc3a3, Got: 9545e35a
+Time: 3765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7f7a5ec8, Got: 1a8363cb
+Time: 3785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3404607f, Got: 9715d2bd
+Time: 3805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4f71e07b, Got: 77912423
+Time: 3825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 63f468af, Got: b9536ca3
+Time: 3905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 91583826, Got: b9ee5aaa
+Time: 3925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 82f5922a, Got: 54145ec5
+Time: 3945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 612ed736, Got: a845eee0
+Time: 3965 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6ff1975d, Got: 5c53e8da
+Time: 3985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6234498a, Got: 72e72987
+Time: 4005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b06847a0, Got: 436320c0
+Time: 4025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1b2d1867, Got: 2059defd
+Time: 4045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9fb7099b, Got: 7d6161f1
+Time: 4065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 93410885, Got: 501f513b
+Time: 4085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 40c482b2, Got: 2e6e20ec
+Time: 4105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 70793038, Got: 607b8c4d
+Time: 4125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: abcf82de, Got: 03ba38bd
+Time: 4145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b09add88, Got: 6c940590
+Time: 4165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b22859aa, Got: 21140dc0
+Time: 4185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4d0f91dd, Got: 5df7dc88
+Time: 4205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a4ce467e, Got: 7daa6f65
+Time: 4225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4a8be218, Got: 56f6a028
+Time: 4245 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1ebe7d25, Got: 979b73f5
+Time: 4265 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b4ee7cb0, Got: 438cc3a3
+Time: 4285 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9545e35a, Got: 7f7a5ec8
+Time: 4305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1a8363cb, Got: 3404607f
+Time: 4325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9715d2bd, Got: 4f71e07b
+Time: 4345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 77912423, Got: 932ab161
+Time: 4365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 239ced39, Got: b7d0e898
+Time: 4385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5626bdcc, Got: 6fcdbbb0
+Time: 4405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 40d2907a, Got: 81842c61
+Time: 4425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 02f86d11, Got: 646f7db3
+Time: 4445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b95514f9, Got: 591f2ade
+Time: 4465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 543d3964, Got: 7a27a573
+Time: 4485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5aa3573f, Got: 5735a675
+Time: 4505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5e972326, Got: 93f86c38
+Time: 4525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3054d153, Got: 32d45c8a
+Time: 4545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8e2011ab, Got: 0af82892
+Time: 4565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8a0a0300, Got: 6cb734d1
+Time: 4585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1ef094ca, Got: 3a5ed453
+Time: 4605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9f8b915c, Got: 2d10a675
+Time: 4625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4556fce6, Got: 1a9b4557
+Time: 4645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0c737a03, Got: 42fc0c6b
+Time: 4665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4c30ce77, Got: 8901a7e2
+Time: 4685 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2b5d6e94, Got: a995945c
+Time: 4705 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: ac5bb617, Got: 4eec3f43
+Time: 4725 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 121487ee, Got: 60601696
+Time: 4745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 66021200, Got: 6186686a
+Time: 4765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 57f13ab9, Got: 125dc817
+Time: 4785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3072a7ad, Got: 6a05c2a8
+Time: 4805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 72bddeae, Got: 9674b9ae
+Time: 4825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4b8c2b12, Got: 4aaf1967
+Time: 4845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 28d281c5, Got: 7d6161f1
+Time: 4925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 93410885, Got: 501f513b
+Time: 4945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 40c482b2, Got: 2e6e20ec
+Time: 4965 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 70793038, Got: 607b8c4d
+Time: 4985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: abcf82de, Got: 03ba38bd
+Time: 5005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b09add88, Got: 6c940590
+Time: 5025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b22859aa, Got: 21140dc0
+Time: 5045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4d0f91dd, Got: 5df7dc88
+Time: 5065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a4ce467e, Got: 7daa6f65
+Time: 5085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4a8be218, Got: 56f6a028
+Time: 5105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1ebe7d25, Got: 979b73f5
+Time: 5125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b4ee7cb0, Got: 438cc3a3
+Time: 5145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9545e35a, Got: 7f7a5ec8
+Time: 5165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1a8363cb, Got: 3404607f
+Time: 5185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9715d2bd, Got: 4f71e07b
+Time: 5205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 77912423, Got: 932ab161
+Time: 5225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 239ced39, Got: b7d0e898
+Time: 5245 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5626bdcc, Got: 6fcdbbb0
+Time: 5265 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 40d2907a, Got: 81842c61
+Time: 5285 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 02f86d11, Got: 646f7db3
+Time: 5305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b95514f9, Got: 591f2ade
+Time: 5325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 543d3964, Got: 7a27a573
+Time: 5345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5aa3573f, Got: 5735a675
+Time: 5365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5e972326, Got: 93f86c38
+Time: 5385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3054d153, Got: 32d45c8a
+Time: 5405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8e2011ab, Got: b06847a0
+Time: 5485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 436320c0, Got: 1b2d1867
+Time: 5505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2059defd, Got: 9fb7099b
+Time: 5525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7d6161f1, Got: 93410885
+Time: 5545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 501f513b, Got: 40c482b2
+Time: 5565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2e6e20ec, Got: 70793038
+Time: 5585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 607b8c4d, Got: abcf82de
+Time: 5605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 03ba38bd, Got: b09add88
+Time: 5625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6c940590, Got: b22859aa
+Time: 5645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 21140dc0, Got: 4d0f91dd
+Time: 5665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5df7dc88, Got: a4ce467e
+Time: 5685 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7daa6f65, Got: 4a8be218
+Time: 5705 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 56f6a028, Got: 1ebe7d25
+Time: 5725 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 979b73f5, Got: b4ee7cb0
+Time: 5745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 438cc3a3, Got: 9545e35a
+Time: 5765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7f7a5ec8, Got: 1a8363cb
+Time: 5785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3404607f, Got: 9715d2bd
+Time: 5805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4f71e07b, Got: 77912423
+Time: 5825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 932ab161, Got: 239ced39
+Time: 5845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b7d0e898, Got: 5626bdcc
+Time: 5865 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6fcdbbb0, Got: 40d2907a
+Time: 5885 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 81842c61, Got: 02f86d11
+Time: 5905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 646f7db3, Got: b95514f9
+Time: 5925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 591f2ade, Got: 543d3964
+Time: 5945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7a27a573, Got: 5aa3573f
+Time: 5965 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5735a675, Got: 5e972326
+Time: 5985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 93f86c38, Got: 3054d153
+Time: 6005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 32d45c8a, Got: 8e2011ab
+Time: 6025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0af82892, Got: 8a0a0300
+Time: 6045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6cb734d1, Got: 1ef094ca
+Time: 6065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3a5ed453, Got: 9f8b915c
+Time: 6085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2d10a675, Got: 4556fce6
+Time: 6105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1a9b4557, Got: 0c737a03
+Time: 6125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 42fc0c6b, Got: 4c30ce77
+Time: 6145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8901a7e2, Got: 2b5d6e94
+Time: 6165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a995945c, Got: ac5bb617
+Time: 6185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a845eee0, Got: 6ff1975d
+Time: 6265 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5c53e8da, Got: 6234498a
+Time: 6285 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 72e72987, Got: b06847a0
+Time: 6305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 436320c0, Got: 1b2d1867
+Time: 6325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2059defd, Got: 9fb7099b
+Time: 6345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7d6161f1, Got: 93410885
+Time: 6365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 501f513b, Got: 40c482b2
+Time: 6385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2e6e20ec, Got: 70793038
+Time: 6405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 607b8c4d, Got: abcf82de
+Time: 6425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 03ba38bd, Got: b09add88
+Time: 6445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6c940590, Got: b22859aa
+Time: 6465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 21140dc0, Got: 4d0f91dd
+Time: 6485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5df7dc88, Got: a4ce467e
+Time: 6505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7daa6f65, Got: 4a8be218
+Time: 6525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 56f6a028, Got: 1ebe7d25
+Time: 6545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 979b73f5, Got: b4ee7cb0
+Time: 6565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 438cc3a3, Got: 9545e35a
+Time: 6585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7f7a5ec8, Got: 1a8363cb
+Time: 6605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3404607f, Got: 9715d2bd
+Time: 6625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4f71e07b, Got: 77912423
+Time: 6645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 932ab161, Got: 239ced39
+Time: 6665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b7d0e898, Got: 5626bdcc
+Time: 6685 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6fcdbbb0, Got: 40d2907a
+Time: 6705 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 81842c61, Got: 02f86d11
+Time: 6725 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 646f7db3, Got: b95514f9
+Time: 6745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 591f2ade, Got: 543d3964
+Time: 6765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7a27a573, Got: 5aa3573f
+Time: 6785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5735a675, Got: 5e972326
+Time: 6805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 93f86c38, Got: 3054d153
+Time: 6825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 32d45c8a, Got: 8e2011ab
+Time: 6845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0af82892, Got: 8a0a0300
+Time: 6865 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6cb734d1, Got: 1ef094ca
+Time: 6885 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3a5ed453, Got: 9f8b915c
+Time: 6905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2d10a675, Got: 4556fce6
+Time: 6925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1a9b4557, Got: 0c737a03
+Time: 6945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 42fc0c6b, Got: 4c30ce77
+Time: 6965 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8901a7e2, Got: 2b5d6e94
+Time: 6985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a995945c, Got: ac5bb617
+Time: 7005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4eec3f43, Got: 121487ee
+Time: 7025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 60601696, Got: 66021200
+Time: 7045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7f7a5ec8, Got: 1a8363cb
+Time: 7125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3404607f, Got: 9715d2bd
+Time: 7145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4f71e07b, Got: 77912423
+Time: 7165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 932ab161, Got: 239ced39
+Time: 7185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b7d0e898, Got: 5626bdcc
+Time: 7205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6fcdbbb0, Got: 40d2907a
+Time: 7225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 81842c61, Got: 02f86d11
+Time: 7245 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 646f7db3, Got: b95514f9
+Time: 7265 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 591f2ade, Got: 543d3964
+Time: 7285 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7a27a573, Got: 5aa3573f
+Time: 7305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5735a675, Got: 5e972326
+Time: 7325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 93f86c38, Got: 3054d153
+Time: 7345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 32d45c8a, Got: 8e2011ab
+Time: 7365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0af82892, Got: 8a0a0300
+Time: 7385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6cb734d1, Got: 1ef094ca
+Time: 7405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3a5ed453, Got: 9f8b915c
+Time: 7425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2d10a675, Got: 4556fce6
+Time: 7445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1a9b4557, Got: 0c737a03
+Time: 7465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 42fc0c6b, Got: 4c30ce77
+Time: 7485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8901a7e2, Got: 2b5d6e94
+Time: 7505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a995945c, Got: ac5bb617
+Time: 7525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4eec3f43, Got: 121487ee
+Time: 7545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 60601696, Got: 66021200
+Time: 7565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6186686a, Got: 57f13ab9
+Time: 7585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 125dc817, Got: 3072a7ad
+Time: 7605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6a05c2a8, Got: 72bddeae
+Time: 7625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9674b9ae, Got: 4b8c2b12
+Time: 7645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4aaf1967, Got: 28d281c5
+Time: 7665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7bfed2bf, Got: 34b4dc0f
+Time: 7685 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1b906073, Got: 12738c6d
+Time: 7705 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 00410721, Got: 663f79db
+Time: 7725 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: bb460e33, Got: 7c3fd9e1
+Time: 7745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1af455ea, Got: 56d66ea6
+Time: 7765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0eb3664e, Got: 9b355d0c
+Time: 7785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3d15e881, Got: 49f97481
+Time: 7805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 977536ed, Got: 580a3e6c
+Time: 7825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a0cfe328, Got: 26289d3b
+Time: 7845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 733f9b78, Got: 5de5cba9
+Time: 7865 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 702211bd, Got: 8ab4d265
+Time: 7885 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 35f00a15, Got: 90f1f4e5
+Time: 7905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 30dd6fa0, Got: 292fa58d
+Time: 7925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6ed7c08e, Got: 20ff815d
+Time: 7945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 33e477f2, Got: a4c7caa4
+Time: 7965 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 31f17642, Got: 64c1e793
+Time: 7985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4df77031, Got: a0c936d1
+Time: 8005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 05c168f0, Got: 81dbe824
+Time: 8025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 45910175, Got: b7b2df33
+Time: 8045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 669dcfb7, Got: 138871a6
+Time: 8065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 587c1604, Got: 6c5f38a7
+Time: 8085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 156459ca, Got: 9e0d1779
+Time: 8105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 241217da, Got: 7c022981
+Time: 8125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3195891f, Got: 7c8e2dde
+Time: 8145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 68616229, Got: 46f9e2ea
+Time: 8165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7e62ba01, Got: 75db43f8
+Time: 8185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 66b238cf, Got: 7c1e808b
+Time: 8205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 04152eb5, Got: 9530fbb8
+Time: 8225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 18c57681, Got: 8277e8b7
+Time: 8245 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5626bdcc, Got: 6fcdbbb0
+Time: 8325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 40d2907a, Got: 81842c61
+Time: 8345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 02f86d11, Got: 646f7db3
+Time: 8365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b95514f9, Got: 591f2ade
+Time: 8385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 543d3964, Got: 7a27a573
+Time: 8405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5aa3573f, Got: 5735a675
+Time: 8425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5e972326, Got: 93f86c38
+Time: 8445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3054d153, Got: 32d45c8a
+Time: 8465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8e2011ab, Got: 0af82892
+Time: 8485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8a0a0300, Got: 6cb734d1
+Time: 8505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1ef094ca, Got: 3a5ed453
+Time: 8525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9f8b915c, Got: 2d10a675
+Time: 8545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4556fce6, Got: 1a9b4557
+Time: 8565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0c737a03, Got: 42fc0c6b
+Time: 8585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4c30ce77, Got: 8901a7e2
+Time: 8605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2b5d6e94, Got: a995945c
+Time: 8625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: ac5bb617, Got: 4eec3f43
+Time: 8645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 121487ee, Got: 60601696
+Time: 8665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b95514f9, Got: 591f2ade
+Time: 8745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 543d3964, Got: 7a27a573
+Time: 8765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5aa3573f, Got: 5735a675
+Time: 8785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5e972326, Got: 93f86c38
+Time: 8805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3054d153, Got: 32d45c8a
+Time: 8825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8e2011ab, Got: 0af82892
+Time: 8845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8a0a0300, Got: 6cb734d1
+Time: 8865 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1ef094ca, Got: 3a5ed453
+Time: 8885 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9f8b915c, Got: 2d10a675
+Time: 8905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4556fce6, Got: 1a9b4557
+Time: 8925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0c737a03, Got: 42fc0c6b
+Time: 8945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4c30ce77, Got: 8901a7e2
+Time: 8965 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2b5d6e94, Got: a995945c
+Time: 8985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: ac5bb617, Got: 4eec3f43
+Time: 9005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 121487ee, Got: 60601696
+Time: 9025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 66021200, Got: 6186686a
+Time: 9045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 57f13ab9, Got: 125dc817
+Time: 9065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3072a7ad, Got: 6a05c2a8
+Time: 9085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 72bddeae, Got: 9674b9ae
+Time: 9105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4b8c2b12, Got: 4aaf1967
+Time: 9125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 28d281c5, Got: 7bfed2bf
+Time: 9145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 34b4dc0f, Got: 1b906073
+Time: 9165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 12738c6d, Got: 00410721
+Time: 9185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 663f79db, Got: bb460e33
+Time: 9205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7c3fd9e1, Got: 1af455ea
+Time: 9225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 56d66ea6, Got: 0eb3664e
+Time: 9245 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9b355d0c, Got: 3d15e881
+Time: 9265 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 49f97481, Got: 977536ed
+Time: 9285 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 580a3e6c, Got: a0cfe328
+Time: 9305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 26289d3b, Got: 733f9b78
+Time: 9325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5de5cba9, Got: 702211bd
+Time: 9345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8ab4d265, Got: 35f00a15
+Time: 9365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 90f1f4e5, Got: 30dd6fa0
+Time: 9385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 292fa58d, Got: 6ed7c08e
+Time: 9405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 20ff815d, Got: 33e477f2
+Time: 9425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a4c7caa4, Got: 31f17642
+Time: 9445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 64c1e793, Got: 4df77031
+Time: 9465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a0c936d1, Got: 05c168f0
+Time: 9485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 81dbe824, Got: 45910175
+Time: 9505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b7b2df33, Got: 669dcfb7
+Time: 9525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 138871a6, Got: 587c1604
+Time: 9545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6c5f38a7, Got: 156459ca
+Time: 9565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9e0d1779, Got: 241217da
+Time: 9585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7c022981, Got: 3195891f
+Time: 9605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7c8e2dde, Got: 68616229
+Time: 9625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 46f9e2ea, Got: 7e62ba01
+Time: 9645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 75db43f8, Got: 66b238cf
+Time: 9665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5735a675, Got: 5e972326
+Time: 9745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 93f86c38, Got: 3054d153
+Time: 9765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 32d45c8a, Got: 8e2011ab
+Time: 9785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0af82892, Got: 8a0a0300
+Time: 9805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6cb734d1, Got: 1ef094ca
+Time: 9825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3a5ed453, Got: 9f8b915c
+Time: 9845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2d10a675, Got: 4556fce6
+Time: 9865 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1a9b4557, Got: 0c737a03
+Time: 9885 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 42fc0c6b, Got: 4c30ce77
+Time: 9905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8901a7e2, Got: 2b5d6e94
+Time: 9925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a995945c, Got: ac5bb617
+Time: 9945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4eec3f43, Got: 121487ee
+Time: 9965 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 60601696, Got: 66021200
+Time: 9985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6186686a, Got: 57f13ab9
+Time: 10005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 125dc817, Got: 3072a7ad
+Time: 10025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6a05c2a8, Got: 72bddeae
+Time: 10045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9674b9ae, Got: 4b8c2b12
+Time: 10065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4aaf1967, Got: 28d281c5
+Time: 10085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7bfed2bf, Got: 34b4dc0f
+Time: 10105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1b906073, Got: 12738c6d
+Time: 10125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 00410721, Got: 663f79db
+Time: 10145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: bb460e33, Got: 7c3fd9e1
+Time: 10165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1af455ea, Got: 56d66ea6
+Time: 10185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0eb3664e, Got: 9b355d0c
+Time: 10205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3d15e881, Got: 49f97481
+Time: 10225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 977536ed, Got: 580a3e6c
+Time: 10245 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a0cfe328, Got: 26289d3b
+Time: 10265 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 733f9b78, Got: 5de5cba9
+Time: 10285 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 702211bd, Got: 8ab4d265
+Time: 10305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 35f00a15, Got: 90f1f4e5
+Time: 10325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 30dd6fa0, Got: 292fa58d
+Time: 10345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6ed7c08e, Got: 20ff815d
+Time: 10365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 33e477f2, Got: a4c7caa4
+Time: 10385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 31f17642, Got: 64c1e793
+Time: 10405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4df77031, Got: a0c936d1
+Time: 10425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 05c168f0, Got: 81dbe824
+Time: 10445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 45910175, Got: b7b2df33
+Time: 10465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 669dcfb7, Got: 138871a6
+Time: 10485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 587c1604, Got: 6c5f38a7
+Time: 10505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 156459ca, Got: 9e0d1779
+Time: 10525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 241217da, Got: 7c022981
+Time: 10545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3195891f, Got: 7c8e2dde
+Time: 10565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 68616229, Got: 46f9e2ea
+Time: 10585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7e62ba01, Got: 75db43f8
+Time: 10605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 66b238cf, Got: 7c1e808b
+Time: 10625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 04152eb5, Got: 9530fbb8
+Time: 10645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 18c57681, Got: 8277e8b7
+Time: 10665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8b0c3fb0, Got: 7f77af50
+Time: 10685 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7e966942, Got: 0f216e65
+Time: 10705 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 14a8ab08, Got: 975bdfc4
+Time: 10725 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1199571c, Got: 1fb4eab8
+Time: 10745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 16d38f14, Got: 902fc05f
+Time: 10765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: aed6591e, Got: ab7c3a1d
+Time: 10785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a78ba023, Got: 406fb03a
+Time: 10805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4b3124d5, Got: 3e5f2f37
+Time: 10825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 509f7099, Got: 7a077df3
+Time: 10845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 69db6954, Got: 782b10bc
+Time: 10865 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: ba772e2e, Got: b50c8e2a
+Time: 10885 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b68a3ff4, Got: 0b169ec7
+Time: 10905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2f140c1d, Got: 2065a948
+Time: 10925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4aaf1967, Got: 28d281c5
+Time: 11005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7bfed2bf, Got: 34b4dc0f
+Time: 11025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1b906073, Got: 12738c6d
+Time: 11045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 00410721, Got: 663f79db
+Time: 11065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: bb460e33, Got: 7c3fd9e1
+Time: 11085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1af455ea, Got: 56d66ea6
+Time: 11105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0eb3664e, Got: 9b355d0c
+Time: 11125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3d15e881, Got: 49f97481
+Time: 11145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 977536ed, Got: 580a3e6c
+Time: 11165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a0cfe328, Got: 26289d3b
+Time: 11185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 733f9b78, Got: 5de5cba9
+Time: 11205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 702211bd, Got: 8ab4d265
+Time: 11225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 35f00a15, Got: 90f1f4e5
+Time: 11245 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 30dd6fa0, Got: 292fa58d
+Time: 11265 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6ed7c08e, Got: 20ff815d
+Time: 11285 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 33e477f2, Got: a4c7caa4
+Time: 11305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 31f17642, Got: 64c1e793
+Time: 11325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4df77031, Got: a0c936d1
+Time: 11345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 05c168f0, Got: 81dbe824
+Time: 11365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 45910175, Got: b7b2df33
+Time: 11385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 669dcfb7, Got: 138871a6
+Time: 11405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 587c1604, Got: 6c5f38a7
+Time: 11425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 156459ca, Got: 9e0d1779
+Time: 11445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 241217da, Got: 7c022981
+Time: 11465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3195891f, Got: 7c8e2dde
+Time: 11485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 68616229, Got: 46f9e2ea
+Time: 11505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7e62ba01, Got: 75db43f8
+Time: 11525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 66b238cf, Got: 7c1e808b
+Time: 11545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 04152eb5, Got: 9530fbb8
+Time: 11565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 18c57681, Got: 8277e8b7
+Time: 11585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8b0c3fb0, Got: 7f77af50
+Time: 11605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7e966942, Got: 0f216e65
+Time: 11625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 14a8ab08, Got: 975bdfc4
+Time: 11645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1199571c, Got: 1fb4eab8
+Time: 11665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 16d38f14, Got: 902fc05f
+Time: 11685 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4aaf1967, Got: 28d281c5
+Time: 11765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7bfed2bf, Got: 34b4dc0f
+Time: 11785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1b906073, Got: 12738c6d
+Time: 11805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 00410721, Got: 663f79db
+Time: 11825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: bb460e33, Got: 7c3fd9e1
+Time: 11845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1af455ea, Got: 56d66ea6
+Time: 11865 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 0eb3664e, Got: 9b355d0c
+Time: 11885 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3d15e881, Got: 49f97481
+Time: 11905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 977536ed, Got: 580a3e6c
+Time: 11925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a0cfe328, Got: 26289d3b
+Time: 11945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 733f9b78, Got: 5de5cba9
+Time: 11965 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 702211bd, Got: 8ab4d265
+Time: 11985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 35f00a15, Got: 90f1f4e5
+Time: 12005 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 30dd6fa0, Got: 292fa58d
+Time: 12025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6ed7c08e, Got: 20ff815d
+Time: 12045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 33e477f2, Got: a4c7caa4
+Time: 12065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 31f17642, Got: 64c1e793
+Time: 12085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4df77031, Got: a0c936d1
+Time: 12105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 05c168f0, Got: 81dbe824
+Time: 12125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 45910175, Got: b7b2df33
+Time: 12145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 669dcfb7, Got: 138871a6
+Time: 12165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 587c1604, Got: 6c5f38a7
+Time: 12185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 156459ca, Got: 9e0d1779
+Time: 12205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 241217da, Got: 7c022981
+Time: 12225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3195891f, Got: 7c8e2dde
+Time: 12245 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 68616229, Got: 46f9e2ea
+Time: 12265 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7e62ba01, Got: 75db43f8
+Time: 12285 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 66b238cf, Got: 7c1e808b
+Time: 12305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 04152eb5, Got: 9530fbb8
+Time: 12325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 18c57681, Got: 8277e8b7
+Time: 12345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8b0c3fb0, Got: 7f77af50
+Time: 12365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7e966942, Got: 0f216e65
+Time: 12385 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 14a8ab08, Got: 975bdfc4
+Time: 12405 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1199571c, Got: 1fb4eab8
+Time: 12425 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 16d38f14, Got: 902fc05f
+Time: 12445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: aed6591e, Got: ab7c3a1d
+Time: 12465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a78ba023, Got: 406fb03a
+Time: 12485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4b3124d5, Got: 3e5f2f37
+Time: 12505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 509f7099, Got: 7a077df3
+Time: 12525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 69db6954, Got: 782b10bc
+Time: 12545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: ba772e2e, Got: b50c8e2a
+Time: 12565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b68a3ff4, Got: 0b169ec7
+Time: 12585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2f140c1d, Got: 2065a948
+Time: 12605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 8341af84, Got: 698b3a4b
+Time: 12625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 55723772, Got: b9cbef78
+Time: 12645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 74a1d913, Got: 84864390
+Time: 12665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5a3198c0, Got: 77e38897
+Time: 12685 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6e117ddb, Got: afa3d033
+Time: 12705 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b1af780f, Got: 62b356ee
+Time: 12725 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b42a13c3, Got: 0be110cf
+Time: 12745 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 5a96df85, Got: 223b919e
+Time: 12765 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3b84e102, Got: 0c465794
+Time: 12785 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 84eee88d, Got: 6faef4c5
+Time: 12805 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 98276864, Got: 5f85c812
+Time: 12825 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 91ea8664, Got: 53ac4966
+Time: 12845 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6bcc1fa7, Got: 96d96ef1
+Time: 12865 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 435b3e2c, Got: 83f3880b
+Time: 12885 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 765f3703, Got: 5545c490
+Time: 12905 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 579fd171, Got: 622b56aa
+Time: 12925 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6c1f3381, Got: 1afb0f9d
+Time: 12945 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 99c7db47, Got: 644791b0
+Time: 13025 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 63f468af, Got: b9536ca3
+Time: 13045 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 91583826, Got: b9ee5aaa
+Time: 13065 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 82f5922a, Got: 54145ec5
+Time: 13085 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 612ed736, Got: a845eee0
+Time: 13105 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6ff1975d, Got: 5c53e8da
+Time: 13125 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 6234498a, Got: 72e72987
+Time: 13145 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b06847a0, Got: 436320c0
+Time: 13165 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 1b2d1867, Got: 2059defd
+Time: 13185 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 9fb7099b, Got: 7d6161f1
+Time: 13205 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 93410885, Got: 501f513b
+Time: 13225 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 40c482b2, Got: 2e6e20ec
+Time: 13245 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 70793038, Got: 607b8c4d
+Time: 13265 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: abcf82de, Got: 03ba38bd
+Time: 13285 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b09add88, Got: 6c940590
+Time: 13305 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: b22859aa, Got: 21140dc0
+Time: 13325 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4d0f91dd, Got: 5df7dc88
+Time: 13345 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: a4ce467e, Got: 7daa6f65
+Time: 13365 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4a8be218, Got: 42fc0c6b
+Time: 13445 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4c30ce77, Got: 8901a7e2
+Time: 13465 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 2b5d6e94, Got: a995945c
+Time: 13485 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: ac5bb617, Got: 4eec3f43
+Time: 13505 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 121487ee, Got: 60601696
+Time: 13525 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 66021200, Got: 6186686a
+Time: 13545 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 57f13ab9, Got: 125dc817
+Time: 13565 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 3072a7ad, Got: 6a05c2a8
+Time: 13585 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 72bddeae, Got: 9674b9ae
+Time: 13605 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 4b8c2b12, Got: 4aaf1967
+Time: 13625 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 28d281c5, Got: 7bfed2bf
+Time: 13645 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 34b4dc0f, Got: 1b906073
+Time: 13665 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 12738c6d, Got: 00410721
+Time: 13685 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 663f79db, Got: bb460e33
+Time: 13705 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+Error: Write data mismatch. Expected: 7c3fd9e1, Got: 1af455ea
+Time: 13725 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block62_6  Scope: dma_pkg.dma_sb::run.Block62_6  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 71
+===TEST FINISH===
+
+=============================================
+              SCOREBOARD REPORT
+---------------------------------------------
+    Total checks passed: 3127.
+    Total checks failed: 626.
+                               TEST FAILED.
+=============================================
+Simulation completed successfully!
+$finish called at time : 14245 ns : File "D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/dma_tb_top.sv" Line 80
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Jul 24 18:49:25 2026...

@@ -14,8 +14,8 @@ class dma_tx;
         rstn dist {1:/990, 0:/10};
     }
     constraint addr_limit {
-        src_addr inside {[32'h000:32'h3FF]};
-        dst_addr inside {[32'h400:32'h7FF]};
+        src_addr inside {[32'h0000:32'h01FF]};
+        dst_addr inside {[32'h1000:32'h11FF]};
     }
     constraint addr_aligned {
         src_addr[1:0]== 2'b00; 

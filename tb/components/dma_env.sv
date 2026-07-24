@@ -36,27 +36,7 @@ class dma_env;
         this.seed= seed;
     endfunction //new()
 
-    task automatic run(dma_seq seq_h= null);
-        string test_name;
-        dma_seq_random_basic seq_basic;
-        dma_seq_random_rstn  seq_rstn;
-        dma_seq_direct_len   seq_len;
-        dma_seq_master       seq_mst;
-
-        if (seq_h== null) begin
-            if ($value$plusargs("TESTNAME=%s", test_name)) begin
-                case (test_name)
-                    "basic":      begin seq_basic= new(gen_drv, num); seq_h= seq_basic; end
-                    "rstn":       begin seq_rstn= new(gen_drv, num); seq_h= seq_rstn;  end
-                    "direct_len": begin seq_len= new(gen_drv, num); seq_h= seq_len;   end
-                    default:      begin seq_mst= new(gen_drv, num); seq_h= seq_mst;   end
-                endcase
-            end else begin
-                seq_mst= new(gen_drv, num);
-                seq_h= seq_mst;
-            end
-        end
-
+    task automatic run(dma_seq seq_h);
         fork
             seq_h.run();
             dma_drv_h.run();

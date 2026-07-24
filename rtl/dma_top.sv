@@ -13,7 +13,7 @@ module dma_top (
     logic empty, full, push, pop;
     logic rd_en_next;
 
-    dma_fifo #(.DEPTH(64), .LENGTH(32)) buffer (.clk(clk),
+    dma_fifo #(.DEPTH(128), .LENGTH(32)) buffer (.clk(clk),
                      .rstn(rstn),
                      .push(push),
                      .pop(pop),

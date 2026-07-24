@@ -12,6 +12,9 @@ class dma_sb;
 
     bit[31:0] expected_rd[$];
     addr_data_t expected_wt[$];
+    bit[31:0] src_data_buf[$];
+    bit[31:0] cur_dst_addr;
+    int wt_count, rd_count;
     int pass, fail;
 
     function new(mailbox #(dma_tx) mon_sb, dma_ram dma_ram_h);
@@ -28,10 +31,16 @@ class dma_sb;
             if (item.start) begin
                 expected_rd.delete();
                 expected_wt.delete();
+                src_data_buf.delete();
+                cur_dst_addr= item.dst_addr;
+                wt_count= 0;
+                rd_count= 0;
 
-                for (int i=0; i<item.len; i++) begin
-                    expected_rd.push_back(item.src_addr+i*4);
-                    expected_wt.push_back('{item.dst_addr+i*4,dma_ram_h.read(item.src_addr+i*4)});
+                if (!item.error) begin
+                    for (int i=0; i<item.len; i++) begin
+                        expected_rd.push_back(item.src_addr+i*4);
+                        src_data_buf.push_back(dma_ram_h.read(item.src_addr+i*4));
+                    end
                 end
             end 
             if (item.rd_en) begin
@@ -43,8 +52,12 @@ class dma_sb;
                     if (expected_rd_addr!==item.rd_addr) begin
                         $error("Read address mismatch. Expected: %h, Got: %h", expected_rd_addr, item.rd_addr);
                         fail++;
-                    end else
+                    end else begin
                         pass++;
+                        expected_wt.push_back('{cur_dst_addr+wt_count*4, src_data_buf[rd_count]});
+                        wt_count++;
+                        rd_count++;
+                    end
                 end
             end
             if (item.wt_en) begin

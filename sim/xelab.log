@@ -12,7 +12,7 @@ Time Resolution for simulation is 1ps
 Compiling package work.dma_pkg
 Compiling package std.std
 Compiling module work.dma_if_default
-Compiling module work.dma_fifo(DEPTH=64)
+Compiling module work.dma_fifo
 Compiling module work.dma_read
 Compiling module work.dma_write
 Compiling module work.dma_top

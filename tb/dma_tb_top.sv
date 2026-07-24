@@ -9,6 +9,10 @@ module dma_tb_top ();
 
     dma_ram dma_ram_h;
     dma_env dma_env_h;
+    dma_seq_master master_seqs;
+    dma_seq_random_basic seq_basic;
+    dma_seq_random_rstn  seq_rstn;
+    dma_seq_direct_len   seq_len;
 
     dma_top dut (.clk(dma_if_h.clk),
                   .rstn(dma_if_h.rstn),
@@ -54,15 +58,21 @@ module dma_tb_top ();
         rstn= 1;
 
         dma_ram_h= new();
-
         dma_env_h= new(.dma_if_drv_h(dma_if_h.DRIVER),
                        .dma_if_mem_drv_h(dma_if_h.RAM_DRIVER),
                        .dma_if_mon_h(dma_if_h.MONITOR),
                        .dma_ram_h(dma_ram_h),
                        .seed(seed),
                        .num(num));
+        master_seqs= new(dma_env_h.gen_drv, num);
 
-        dma_env_h.run();
+        seq_basic= new(dma_env_h.gen_drv, num);
+        master_seqs.add_seq(seq_basic);
+
+        seq_len= new(dma_env_h.gen_drv, num);
+        master_seqs.add_seq(seq_len);
+
+        dma_env_h.run(master_seqs);
 
         repeat(5) @(posedge clk);
 

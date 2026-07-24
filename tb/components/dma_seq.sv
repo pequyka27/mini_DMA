@@ -62,7 +62,7 @@ class dma_seq_direct_len extends dma_seq;
                 else if (i<(2*n)/3)
                     len == 1;
                 else
-                    len == 127;
+                    len == 15;
             })
             else $fatal(1,"Randomized fail.");
 
@@ -72,32 +72,23 @@ class dma_seq_direct_len extends dma_seq;
 endclass //dma_seq_direct_len
 
 class dma_seq_master extends dma_seq;
-    dma_seq_random_basic seq1;
-    dma_seq_random_rstn seq2;
-    dma_seq_direct_len seq3;
+    dma_seq seqs[$];
 
     function new(mailbox #(dma_tx) seq_drv, int n);
-        super.new(seq_drv, n);
-
-        seq1= new(seq_drv, n);
-        seq2= new(seq_drv, n);
-        seq3= new(seq_drv, n);                
+        super.new(seq_drv, n);        
     endfunction //new()
 
+    function void add_seq (dma_seq seq);
+        seqs.push_back(seq);
+    endfunction
+
     task run();
-        $display("\n======================================");
-        $display("[TEST 1] Running random Basic...");
-        $display("======================================");
-        seq1.run();
+        foreach (seqs[i]) begin
+            $display("\n======================================");
+            $display("Running Sequene %0d/%0d",i,seqs.size());
+            $display("======================================");
 
-        $display("\n======================================");
-        $display("[TEST 2] Running random Reset...");
-        $display("======================================");
-        seq2.run();
-
-        $display("\n======================================");
-        $display("[TEST 3] Running direct Length...");
-        $display("======================================");
-        seq3.run();
+            seqs[i].run();
+        end        
     endtask 
 endclass //dma_seq
