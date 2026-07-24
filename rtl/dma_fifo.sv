@@ -22,7 +22,7 @@ module dma_fifo #(parameter LENGTH=32, DEPTH= 16) (
                 wt_h<= (wt_h+1)%DEPTH;
             end
             if (pop&&~empty) begin
-                dout<= fifo[rd_h];
+                
                 rd_h<= (rd_h+1)%DEPTH;
             end
 
@@ -37,5 +37,6 @@ module dma_fifo #(parameter LENGTH=32, DEPTH= 16) (
 
     assign full= (size==DEPTH);
     assign empty= (size==0);
+    assign dout= fifo[rd_h];
     
 endmodule
