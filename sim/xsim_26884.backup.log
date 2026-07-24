@@ -1,0 +1,59 @@
+#-----------------------------------------------------------
+# xsim v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Jul 24 17:48:22 2026
+# Process ID         : 26884
+# Current directory  : D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/sim
+# Command line       : xsim.exe -mode tcl -source {xsim.dir/tb_top/xsim_script.tcl}
+# Log file           : D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/sim/xsim.log
+# Journal file       : D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/sim\xsim.jou
+# Running On         : Pequyka
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450HX
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 21168 MB
+# Swap memory        : 7784 MB
+# Total Virtual      : 28953 MB
+# Available Virtual  : 8610 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_top/xsim_script.tcl
+# xsim {tb_top} -testplusarg NUM=20 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+=== START TEST (N=20, SEED=1) ===
+
+======================================
+[TEST 1] Running random Basic...
+======================================
+
+======================================
+[TEST 2] Running random Reset...
+======================================
+
+======================================
+[TEST 3] Running direct Length...
+======================================
+Error: Write data mismatch. Expected: 47f6e0f0, Got: 6a98aa5a
+Time: 75955 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block54_5  Scope: dma_pkg.dma_sb::run.Block54_5  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 63
+Error: Write data mismatch. Expected: 74895102, Got: 419361ed
+Time: 75985 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block54_5  Scope: dma_pkg.dma_sb::run.Block54_5  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 63
+Error: Write data mismatch. Expected: 8169ba75, Got: 41261839
+Time: 76015 ns  Iteration: 0  Process: /dma_pkg/dma_sb::run/Block54_5  Scope: dma_pkg.dma_sb::run.Block54_5  File: D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/components/dma_sb.sv Line: 63
+===TEST FINISH===
+
+=============================================
+              SCOREBOARD REPORT
+---------------------------------------------
+    Total checks passed: 9448.
+    Total checks failed: 3.
+                               TEST FAILED.
+=============================================
+Simulation completed successfully!
+$finish called at time : 95245 ns : File "D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/mini_dma_tb_top.sv" Line 70
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Jul 24 17:48:24 2026...

@@ -46,9 +46,9 @@ From the `sim/` directory:
 ### 1. Compile & Elaborate
 ```powershell
 xvlog -sv -f filelist.f
-xelab mini_dma_tb_top -debug typical -s tb_top
+xelab dma_tb_top -debug typical -s tb_top
 ```
-
+<!-- cd sim; xvlog -sv -f filelist.f; xelab dma_tb_top -debug typical -s tb_top; xsim tb_top -runall -testplusarg '"NUM=20"' -->
 ### 2. Run Simulation
 
 - **Run All Testcases (Default Master Sequence):**

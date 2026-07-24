@@ -1,1 +1,1 @@
-"mini_dma_tb_top" -debug "typical" -s "tb_top" 
+"dma_tb_top" -debug "typical" -s "tb_top" 

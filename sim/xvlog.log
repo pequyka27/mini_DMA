@@ -1,0 +1,12 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/rtl/dma_fifo.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_fifo
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/rtl/dma_read.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_read
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/rtl/dma_write.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_write
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/rtl/dma_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/dma_if.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/dma_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/project/VLSI/Projects/phases/phase2-sv/mini-dma-sv-verif/tb/dma_tb_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_tb_top
