@@ -17,7 +17,7 @@ class dma_env;
     int num;
     int seed;
 
-    function new(virtual dma_if.DRIVER dma_if_drv_h, virtual dma_if.RAM_DRIVER dma_if_mem_drv_h, virtual dma_if.MONITOR dma_if_mon_h, dma_ram dma_ram_h, int num, int seed);
+    function new(virtual dma_if.DRIVER dma_if_drv_h, virtual dma_if.RAM_DRIVER dma_if_mem_drv_h, virtual dma_if.MONITOR dma_if_mon_h, int num, int seed);
         this.dma_if_drv_h= dma_if_drv_h;
         this.dma_if_mem_drv_h= dma_if_mem_drv_h;
         this.dma_if_mon_h= dma_if_mon_h;
@@ -25,7 +25,7 @@ class dma_env;
         gen_drv= new();
         mon_sb= new();
 
-        this.dma_ram_h= dma_ram_h;
+        this.dma_ram_h= new();
 
         dma_drv_h= new(gen_drv, dma_if_drv_h);
         dma_ram_drv_h= new(dma_if_mem_drv_h, dma_ram_h);
@@ -36,21 +36,10 @@ class dma_env;
         this.seed= seed;
     endfunction //new()
 
-    task automatic run();
-        dma_seq_master master_seqs;
-        dma_seq_random_basic seq_basic;
-        dma_seq_random_rstn  seq_rstn;
-        dma_seq_direct_len   seq_len;
-
-        master_seqs= new(gen_drv, num);
-        seq_len= new(gen_drv, num);
-        seq_basic= new(gen_drv, num);
-
-        master_seqs.add_seq(seq_basic);
-        master_seqs.add_seq(seq_len);
+    task automatic run(dma_seq seqs);
 
         fork
-            master_seqs.run();
+            seqs.run();
             dma_drv_h.run();
             dma_ram_drv_h.run();
             dma_mon_h.run();

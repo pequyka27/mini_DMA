@@ -9,4 +9,5 @@ package dma_pkg;
     `include "components/dma_mon.sv"
     `include "components/dma_sb.sv"
     `include "components/dma_env.sv"
+    `include "components/dma_test.sv"
 endpackage

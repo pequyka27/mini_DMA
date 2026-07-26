@@ -1,4 +1,4 @@
-typedef struct  {
+typedef struct {
     bit[31:0] addr;
     bit[31:0] data;
 } addr_data_t;
@@ -6,15 +6,12 @@ typedef struct  {
 
 class dma_sb;
     mailbox #(dma_tx) mon_sb;
-
     dma_ram dma_ram_h;
     dma_tx item;
 
-    bit[31:0] expected_rd[$];
-    addr_data_t expected_wt[$];
-    bit[31:0] src_data_buf[$];
-    bit[31:0] cur_dst_addr;
-    int wt_count, rd_count;
+    bit[31:0] rd_addr_exp[$];
+    addr_data_t wt_exp[$];
+    bit[31:0] rd_data_exp[$];
     int pass, fail;
 
     function new(mailbox #(dma_tx) mon_sb, dma_ram dma_ram_h);
@@ -29,41 +26,37 @@ class dma_sb;
             mon_sb.get(item);
 
             if (item.start && !item.error) begin
-                expected_rd.delete();
-                expected_wt.delete();
-                src_data_buf.delete();
-                cur_dst_addr= item.dst_addr;
-                wt_count= 0;
-                rd_count= 0;
+                rd_addr_exp.delete();
+                wt_exp.delete();
+                rd_data_exp.delete();
 
-                for (int i=0; i<item.len; i++) begin
-                    expected_rd.push_back(item.src_addr+i*4);
-                    src_data_buf.push_back(dma_ram_h.read(item.src_addr+i*4));
+                for (int i=0; i<item.len; i++) begin: pre_calculate_expect
+                    bit[31:0] data = dma_ram_h.read(item.src_addr+i*4);
+                    rd_addr_exp.push_back(item.src_addr+i*4);
+                    rd_data_exp.push_back(data);
+                    wt_exp.push_back('{item.dst_addr+i*4, data});
                 end
             end 
             if (item.rd_en) begin
-                if (expected_rd.size()==0) begin
+                if (rd_addr_exp.size()==0) begin
                     $error("Unexpected rd_en signal from DUT.");
                     fail++;
                 end else begin
-                    bit[31:0] expected_rd_addr= expected_rd.pop_front();
-                    if (expected_rd_addr!==item.rd_addr) begin
-                        $error("Read address mismatch. Expected: %h, Got: %h", expected_rd_addr, item.rd_addr);
+                    bit[31:0] exp_addr= rd_addr_exp.pop_front();
+                    if (exp_addr!==item.rd_addr) begin
+                        $error("Read address mismatch. Expected: %h, Got: %h", exp_addr, item.rd_addr);
                         fail++;
                     end else begin
                         pass++;
-                        expected_wt.push_back('{cur_dst_addr+wt_count*4, src_data_buf[rd_count]});
-                        wt_count++;
-                        rd_count++;
                     end
                 end
             end
             if (item.wt_en) begin
-                if (expected_wt.size()==0) begin
+                if (wt_exp.size()==0) begin
                     $error("Unexpected wt_en signal from DUT.");
                     fail++;
                 end else begin
-                    addr_data_t write_item= expected_wt.pop_front();
+                    addr_data_t write_item= wt_exp.pop_front();
 
                     if (write_item.addr!==item.wt_addr) begin
                         $error("Write address mismatch. Expected: %h, Got: %h", write_item.addr, item.wt_addr);
@@ -81,15 +74,15 @@ class dma_sb;
     endtask //automatic
 
     function void report;
-        $display("\n=============================================");
+        $display("\n =============================================");
         $display("              SCOREBOARD REPORT");
         $display("---------------------------------------------");
-        $display("    Total checks passed: %0d.", pass);
-        $display("    Total checks failed: %0d.", fail);
+        $display("    Total checks passed: %d.", pass);
+        $display("    Total checks failed: %d.", fail);
         if (fail==0) 
-            $display("                               TEST PASSED.");
+            $display("                                TEST PASSED.");
         else 
-            $display("                               TEST FAILED.");
-        $display("=============================================");
+            $display("                                TEST FAILED.");
+        $display("==============================================");
     endfunction
 endclass //dma_sb

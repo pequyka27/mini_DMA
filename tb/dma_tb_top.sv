@@ -5,11 +5,10 @@ import dma_pkg::*;
 module dma_tb_top ();
     logic clk, rstn;
 
-    dma_if dma_if_h(clk, rstn);
+    dma_test dma_test_h;
 
-    dma_ram dma_ram_h;
-    dma_env dma_env_h;
-
+    dma_if dma_if_h(.clk(clk),
+                    .rstn(rstn));
 
     dma_top dut (.clk(dma_if_h.clk),
                   .rstn(dma_if_h.rstn),
@@ -29,7 +28,7 @@ module dma_tb_top ();
 
     initial begin
         forever begin
-            #5 clk= ~clk;
+            #5 clk = ~clk;
         end
     end
 
@@ -47,27 +46,23 @@ module dma_tb_top ();
         $display("=== START TEST (N=%0d, SEED=%0d) ===", num, seed);
     end
 
-
     initial begin
         clk= 0;
         rstn= 0;
 
         repeat(2) @(posedge clk);
         rstn= 1;
+        repeat(2) @(posedge clk);
 
-        dma_ram_h= new();
-        dma_env_h= new(.dma_if_drv_h(dma_if_h.DRIVER),
-                       .dma_if_mem_drv_h(dma_if_h.RAM_DRIVER),
-                       .dma_if_mon_h(dma_if_h.MONITOR),
-                       .dma_ram_h(dma_ram_h),
-                       .seed(seed),
-                       .num(num));
+        dma_test_h= new(.dma_if_drv_h(dma_if_h.DRIVER),
+                        .dma_if_mem_drv_h(dma_if_h.RAM_DRIVER),
+                        .dma_if_mon_h(dma_if_h.MONITOR),
+                        .seed(seed),
+                        .num(num));
         
-        dma_env_h.run();
+        dma_test_h.run();
 
-        repeat(5) @(posedge clk);
-
-        $display("Simulation completed successfully!");
+        repeat(2) @(posedge clk);
         $finish;
     end
 
