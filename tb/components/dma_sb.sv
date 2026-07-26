@@ -28,7 +28,7 @@ class dma_sb;
         forever begin
             mon_sb.get(item);
 
-            if (item.start) begin
+            if (item.start && !item.error) begin
                 expected_rd.delete();
                 expected_wt.delete();
                 src_data_buf.delete();
@@ -36,11 +36,9 @@ class dma_sb;
                 wt_count= 0;
                 rd_count= 0;
 
-                if (!item.error) begin
-                    for (int i=0; i<item.len; i++) begin
-                        expected_rd.push_back(item.src_addr+i*4);
-                        src_data_buf.push_back(dma_ram_h.read(item.src_addr+i*4));
-                    end
+                for (int i=0; i<item.len; i++) begin
+                    expected_rd.push_back(item.src_addr+i*4);
+                    src_data_buf.push_back(dma_ram_h.read(item.src_addr+i*4));
                 end
             end 
             if (item.rd_en) begin

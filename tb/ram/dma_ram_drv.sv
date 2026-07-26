@@ -12,7 +12,7 @@ class dma_ram_drv;
             @(posedge dma_if_h.clk);
 
             if (dma_if_h.rd_en) begin
-                dma_if_h.rd_data= dma_ram_h.read(dma_if_h.rd_addr);
+                dma_if_h.rd_data<= dma_ram_h.read(dma_if_h.rd_addr);
             end
             if (dma_if_h.wt_en) begin
                 dma_ram_h.write(dma_if_h.wt_addr, dma_if_h.wt_data);

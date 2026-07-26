@@ -12,6 +12,7 @@ class dma_drv;
         dma_if_h.start <= 0;
         forever begin
             gen_drv.get(item); 
+            wait(dma_if_h.busy == 0);
             @(posedge dma_if_h.clk);
 
             dma_if_h.src_addr<= item.src_addr;
@@ -20,9 +21,12 @@ class dma_drv;
             dma_if_h.start<= 1;
 
             @(posedge dma_if_h.clk);
-            dma_if_h.start<= 0;
-
-            wait(dma_if_h.done== 1 || dma_if_h.error== 1);
+            if (dma_if_h.error) begin
+                dma_if_h.start<= 0;
+            end else begin
+                dma_if_h.start<= 0;
+                wait(dma_if_h.done== 1);
+            end
         end
     endtask //automatic
 

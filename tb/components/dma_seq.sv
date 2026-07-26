@@ -85,7 +85,7 @@ class dma_seq_master extends dma_seq;
     task run();
         foreach (seqs[i]) begin
             $display("\n======================================");
-            $display("Running Sequene %0d/%0d",i,seqs.size());
+            $display("Running Sequene %0d/%0d",i+1,seqs.size());
             $display("======================================");
 
             seqs[i].run();

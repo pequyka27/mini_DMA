@@ -9,10 +9,7 @@ module dma_tb_top ();
 
     dma_ram dma_ram_h;
     dma_env dma_env_h;
-    dma_seq_master master_seqs;
-    dma_seq_random_basic seq_basic;
-    dma_seq_random_rstn  seq_rstn;
-    dma_seq_direct_len   seq_len;
+
 
     dma_top dut (.clk(dma_if_h.clk),
                   .rstn(dma_if_h.rstn),
@@ -50,6 +47,7 @@ module dma_tb_top ();
         $display("=== START TEST (N=%0d, SEED=%0d) ===", num, seed);
     end
 
+
     initial begin
         clk= 0;
         rstn= 0;
@@ -64,15 +62,8 @@ module dma_tb_top ();
                        .dma_ram_h(dma_ram_h),
                        .seed(seed),
                        .num(num));
-        master_seqs= new(dma_env_h.gen_drv, num);
-
-        seq_basic= new(dma_env_h.gen_drv, num);
-        master_seqs.add_seq(seq_basic);
-
-        seq_len= new(dma_env_h.gen_drv, num);
-        master_seqs.add_seq(seq_len);
-
-        dma_env_h.run(master_seqs);
+        
+        dma_env_h.run();
 
         repeat(5) @(posedge clk);
 

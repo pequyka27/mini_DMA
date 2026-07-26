@@ -36,9 +36,21 @@ class dma_env;
         this.seed= seed;
     endfunction //new()
 
-    task automatic run(dma_seq seq_h);
+    task automatic run();
+        dma_seq_master master_seqs;
+        dma_seq_random_basic seq_basic;
+        dma_seq_random_rstn  seq_rstn;
+        dma_seq_direct_len   seq_len;
+
+        master_seqs= new(gen_drv, num);
+        seq_len= new(gen_drv, num);
+        seq_basic= new(gen_drv, num);
+
+        master_seqs.add_seq(seq_basic);
+        master_seqs.add_seq(seq_len);
+
         fork
-            seq_h.run();
+            master_seqs.run();
             dma_drv_h.run();
             dma_ram_drv_h.run();
             dma_mon_h.run();

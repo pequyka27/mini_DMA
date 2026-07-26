@@ -1,0 +1,1 @@
+-debug "typical" "dma_tb_top" -s "dma_tb_top_sim" 
