@@ -1,0 +1,6 @@
+# Vivado / XSim simulation outputs
+*.jou
+*.log
+*.pb
+*.wdb
+xsim.dir/

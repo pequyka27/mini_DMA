@@ -17,11 +17,7 @@ class dma_tx;
         src_addr inside {[32'h0000:32'h01FF]};
         dst_addr inside {[32'h1000:32'h11FF]};
     }
-    constraint addr_aligned {
-        src_addr[1:0]== 2'b00; 
-        dst_addr[1:0]== 2'b00; 
-    }
     constraint valid_len {
-        len inside {[0:127]};
+        len inside {[0:128]};
     }
 endclass //dma_tx

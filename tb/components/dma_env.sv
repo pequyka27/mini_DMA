@@ -8,7 +8,6 @@ class dma_env;
 
     dma_ram dma_ram_h;
 
-    dma_seq dma_seq_h;
     dma_drv dma_drv_h;
     dma_ram_drv dma_ram_drv_h;
     dma_mon dma_mon_h;

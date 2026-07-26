@@ -1,7 +1,7 @@
 interface dma_if (input clk, rstn);
     logic start;
     logic[31:0] src_addr, dst_addr;
-    shortint len;
+    int unsigned len;
     logic[31:0] rd_data;
 
     logic busy, done, error;

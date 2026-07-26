@@ -1,7 +1,0 @@
-Running: xsim.dir/tb_top/xsimk.exe -runall -simmode gui -wdb tb_top.wdb -simrunnum 0 -socket 13322
-Design successfully loaded
-Design Loading Memory Usage: 18588 KB (Peak: 18588 KB)
-Design Loading CPU Usage: 46 ms
-Simulation completed
-Simulation Memory Usage: 21304 KB (Peak: 21304 KB)
-Simulation CPU Usage: 92 ms
