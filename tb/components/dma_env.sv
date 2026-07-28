@@ -14,9 +14,8 @@ class dma_env;
     dma_sb dma_sb_h;
 
     int num;
-    int seed;
 
-    function new(virtual dma_if.DRIVER dma_if_drv_h, virtual dma_if.RAM_DRIVER dma_if_mem_drv_h, virtual dma_if.MONITOR dma_if_mon_h, int num, int seed);
+    function new(virtual dma_if.DRIVER dma_if_drv_h, virtual dma_if.RAM_DRIVER dma_if_mem_drv_h, virtual dma_if.MONITOR dma_if_mon_h, int num);
         this.dma_if_drv_h= dma_if_drv_h;
         this.dma_if_mem_drv_h= dma_if_mem_drv_h;
         this.dma_if_mon_h= dma_if_mon_h;
@@ -32,7 +31,6 @@ class dma_env;
         dma_sb_h= new(mon_sb, dma_ram_h);
 
         this.num=num;
-        this.seed= seed;
     endfunction //new()
 
     task automatic run(dma_seq seqs);

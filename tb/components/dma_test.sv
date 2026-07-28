@@ -1,11 +1,10 @@
 class dma_test;
     dma_env dma_env_h;
 
-    function new(virtual dma_if.DRIVER dma_if_drv_h, virtual dma_if.RAM_DRIVER dma_if_mem_drv_h, virtual dma_if.MONITOR dma_if_mon_h, int num, int seed);
+    function new(virtual dma_if.DRIVER dma_if_drv_h, virtual dma_if.RAM_DRIVER dma_if_mem_drv_h, virtual dma_if.MONITOR dma_if_mon_h, int num);
         dma_env_h= new(.dma_if_drv_h(dma_if_drv_h),
                        .dma_if_mem_drv_h(dma_if_mem_drv_h),
                        .dma_if_mon_h(dma_if_mon_h),
-                       .seed(seed),
                        .num(num));
     endfunction //new()
 

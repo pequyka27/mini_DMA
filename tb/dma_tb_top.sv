@@ -33,17 +33,10 @@ module dma_tb_top ();
     end
 
     int num;
-    int seed;
-    int dummy;
     initial begin
         if (!$value$plusargs("NUM=%d", num))
             num = 10;
-        if ($value$plusargs("SEED=%d", seed)) begin
-            dummy = $urandom(seed);
-        end else begin
-            seed = 1;
-        end
-        $display("=== START TEST (N=%0d, SEED=%0d) ===", num, seed);
+        $display("=== START TEST (N=%0d) ===", num);
     end
 
     initial begin
@@ -57,7 +50,6 @@ module dma_tb_top ();
         dma_test_h= new(.dma_if_drv_h(dma_if_h.DRIVER),
                         .dma_if_mem_drv_h(dma_if_h.RAM_DRIVER),
                         .dma_if_mon_h(dma_if_h.MONITOR),
-                        .seed(seed),
                         .num(num));
         
         dma_test_h.run();
