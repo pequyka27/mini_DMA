@@ -84,9 +84,9 @@ xvlog -sv -f filelist.f; xelab dma_tb_top -debug typical -s tb_top
 ### 2. Run Simulation
 
 ```powershell
-# Default (NUM=10, SEED=1)
+# Default (NUM=10)
 xsim tb_top -runall
 
-# Custom number of iterations and seed
-xsim tb_top -runall -testplusarg '"NUM=100"' -testplusarg '"SEED=9999"'
+# Custom number of iterations
+xsim tb_top -runall -testplusarg '"NUM=100"'
 ```
