@@ -1,11 +1,13 @@
 class dma_mon;
     virtual dma_if.MONITOR dma_if_h;
     mailbox #(dma_tx) mon_sb;
+    mailbox #(dma_tx) mon_cov;
     dma_tx dma_tx_h;
 
 
-    function new(mailbox #(dma_tx) mon_sb, virtual dma_if dma_if_h);
+    function new(mailbox #(dma_tx) mon_sb, mailbox #(dma_tx) mon_cov, virtual dma_if dma_if_h);
         this.mon_sb= mon_sb;
+        this.mon_cov= mon_cov;
         this.dma_if_h= dma_if_h;
     endfunction //new()
 
@@ -32,6 +34,7 @@ class dma_mon;
                 dma_tx_h.wt_data= dma_if_h.wt_data;
 
                 mon_sb.put(dma_tx_h);
+                mon_cov.put(dma_tx_h);
             end
         end
     endtask //automatic

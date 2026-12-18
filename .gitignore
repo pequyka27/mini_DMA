@@ -3,5 +3,7 @@
 *.log
 *.pb
 *.wdb
+*.vcd
 xsim.dir/
+xsim.covdb/
 docs
