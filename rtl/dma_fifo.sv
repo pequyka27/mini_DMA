@@ -17,17 +17,19 @@ module dma_fifo #(parameter LENGTH=32, DEPTH= 128) (
         if (~rstn) begin
             wt_h<= 0;
             rd_h<= 0;
-            dout<= 0;
         end else begin
-            if (push_en) begin
-                fifo[wt_h[ADDR_WIDTH-1:0]]<= din;
+            if (push_en)
                 wt_h<= wt_h+1;
-            end
-            if (pop_en) begin
-                dout<= fifo[rd_h[ADDR_WIDTH-1:0]];
+            if (pop_en)
                 rd_h<= rd_h+1;
-            end
         end
+    end
+
+    always_ff @(posedge clk) begin
+        if (push_en)
+            fifo[wt_h[ADDR_WIDTH-1:0]]<= din;
+        if (pop_en)
+            dout<= fifo[rd_h[ADDR_WIDTH-1:0]];
     end
 
     assign push_en= push &&(~full | pop);

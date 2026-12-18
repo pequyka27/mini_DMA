@@ -21,6 +21,16 @@ Pipelined memory-to-memory DMA controller (`dma_top`) with a decoupled `dma_read
 | Scoreboard Checks | **744,936 passed / 0 failed** (`TEST PASSED`) |
 | Functional Coverage (`dma_cov`) | **100.00%** |
 
+## Synthesis & PPA (Vivado OOC, Zynq-7000 `xc7z020clg400-1`)
+
+| Metric | Before BRAM Refactor | After BRAM Refactor (`dma_fifo.sv`) |
+| :--- | :---: | :---: |
+| Slice LUTs | `1,470` (`2.76%`) | **`210`** (`0.39%`) |
+| Slice Registers (FF) | `4,363` (`4.10%`) | **`215`** (`0.20%`) |
+| Block RAM (`RAMB18E1`) | `0` | **`0.5`** (`1 × RAMB18E1`) |
+| Inferred Latches / Warnings | `0` / `3` | **`0` / `0`** (clean `slang` & Vivado) |
+| Post-Synth Fmax (`100 MHz` clk) | `174.6 MHz` (`WNS +4.273 ns`) | **`211.3 MHz`** (`WNS +5.267 ns`) |
+
 ## Test Sequences (`dma_test`)
 
 | Sequence | Description |
