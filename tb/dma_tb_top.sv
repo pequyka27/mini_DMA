@@ -35,7 +35,7 @@ module dma_tb_top ();
     int num;
     initial begin
         if (!$value$plusargs("NUM=%d", num))
-            num = 10;
+            num = 500;
         $display("=== START TEST (N=%0d) ===", num);
     end
 

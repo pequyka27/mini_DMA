@@ -13,11 +13,12 @@ Pipelined memory-to-memory DMA controller (`dma_top`) with a decoupled `dma_read
                         dma_sb            dma_cov
 ```
 
-## Verification Results (Vivado `xsim`, `+NUM=20`, seed `1`)
+## Verification Results (Vivado `xsim`, `NUM=500`, seed `1`)
 
 | Metric | Result |
 | :--- | :--- |
-| Scoreboard Checks | **29,592 passed / 0 failed** (`TEST PASSED`) |
+| Total DMA Transfers | **3,500** (`7` sequences × `500`) |
+| Scoreboard Checks | **744,936 passed / 0 failed** (`TEST PASSED`) |
 | Functional Coverage (`dma_cov`) | **100.00%** |
 
 ## Test Sequences (`dma_test`)
@@ -40,5 +41,5 @@ From `sim/`:
 cd sim
 xvlog -sv -f filelist.f
 xelab dma_tb_top -debug typical -s dma_tb_top_sim
-xsim dma_tb_top_sim -testplusarg "NUM=20" -sv_seed 1 -runall
+xsim dma_tb_top_sim -sv_seed 1 -runall
 ```

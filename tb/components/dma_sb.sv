@@ -12,11 +12,12 @@ class dma_sb;
     bit[31:0] rd_addr_exp[$];
     addr_data_t wt_exp[$];
     bit[31:0] rd_data_exp[$];
-    int pass, fail;
+    int tx_cnt, pass, fail;
 
     function new(mailbox #(dma_tx) mon_sb, dma_ram dma_ram_h);
         this.mon_sb= mon_sb;  
         this.dma_ram_h= dma_ram_h;
+        tx_cnt= 0;
         pass= 0;
         fail= 0;
     endfunction //new()
@@ -24,6 +25,9 @@ class dma_sb;
     task automatic run();
         forever begin
             mon_sb.get(item);
+
+            if (item.start)
+                tx_cnt++;
 
             if (item.start && !item.error) begin
                 rd_addr_exp.delete();
@@ -77,6 +81,7 @@ class dma_sb;
         $display("\n =============================================");
         $display("              SCOREBOARD REPORT");
         $display("---------------------------------------------");
+        $display("    Total DMA transfers: %d.", tx_cnt);
         $display("    Total checks passed: %d.", pass);
         $display("    Total checks failed: %d.", fail);
         if (fail==0) 
